@@ -1,2 +1,5 @@
-
-/* Your CSS Code here. */
+.holder {
+    display: flex;                /* Enable flexbox */
+    justify-content: space-between; /* Even spacing in a row */
+    flex-wrap: wrap;              /* Items go to next line if more are added */
+}
